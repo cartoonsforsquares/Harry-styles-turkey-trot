@@ -1,0 +1,15 @@
+.DS_Store
+.claude/
+
+# originals and working art stay on this computer
+Photos/
+Exports/
+Working Files/
+*.png
+*.psd
+*.jpg
+*.avif
+
+# drafts
+drafts/
+draft-*.html

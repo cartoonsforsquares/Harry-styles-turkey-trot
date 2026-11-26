@@ -1,0 +1,41 @@
+{
+  "harry": {
+    "frames": [
+      "run-1",
+      "run-2",
+      "run-3",
+      "run-4",
+      "run-5",
+      "run-6",
+      "punch-L",
+      "punch-R",
+      "jump"
+    ],
+    "w": 470,
+    "h": 565,
+    "footY": 551.2,
+    "bodyX": 239.5,
+    "lift": {
+      "run-1": 0.0,
+      "run-2": 0.0,
+      "run-3": 13.0,
+      "run-4": 0.0,
+      "run-5": 0.0,
+      "run-6": 13.0,
+      "punch-L": 0.0,
+      "punch-R": 0.0,
+      "jump": 9.6
+    },
+    "shiftX": {
+      "run-1": 0.0,
+      "run-2": 14.7,
+      "run-3": 22.3,
+      "run-4": -0.1,
+      "run-5": 14.7,
+      "run-6": 20.2,
+      "punch-L": 0,
+      "punch-R": 0,
+      "jump": 0
+    }
+  }
+}
